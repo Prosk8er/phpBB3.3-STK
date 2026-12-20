@@ -25,7 +25,32 @@ class datafile_3_3_18
 	* @var Array The bots
 	*/
 	var $bots = array(
-		// No bots changes 3.3.17 -> 3.3.18
+		'OAI-SearchBot [Bot]'			=> array('OAI-SearchBot/', '', 'AI_CRAWLERS'),
+		'OAI-AdsBot [Bot]'				=> array('OAI-AdsBot/', '', 'AI_CRAWLERS'),
+		'GPTBot [Bot]'					=> array('GPTBot/', '', 'AI_CRAWLERS'),
+		'ChatGPT-User [Bot]'			=> array('ChatGPT-User/', '', 'AI_CRAWLERS'),
+		'ClaudeBot [Bot]'				=> array('ClaudeBot/', '', 'AI_CRAWLERS'),
+		'Claude-User [Bot]'				=> array('Claude-User/', '', 'AI_CRAWLERS'),
+		'Claude-SearchBot [Bot]'		=> array('Claude-SearchBot/', '', 'AI_CRAWLERS'),
+		'Claude-Web [Bot]'				=> array('Claude-Web/', '', 'AI_CRAWLERS'),
+		'Google-Extended [Bot]'			=> array('Google-Extended', '', 'AI_CRAWLERS'),
+		'Google-CloudVertexBot [Bot]'	=> array('Google-CloudVertexBot/', '', 'AI_CRAWLERS'),
+		'FacebookBot [Bot]'				=> array('FacebookBot/', '', 'AI_CRAWLERS'),
+		'FacebookExternalHit [Bot]'		=> array('facebookexternalhit/', '', 'AI_CRAWLERS'),
+		'Meta-ExternalAgent [Bot]'		=> array('meta-externalagent/', '', 'AI_CRAWLERS'),
+		'Meta-ExternalAds [Bot]'		=> array('meta-externalads/', '', 'AI_CRAWLERS'),
+		'Meta-ExternalFetcher [Bot]'	=> array('meta-externalfetcher/', '', 'AI_CRAWLERS'),
+		'Meta-WebIndexer [Bot]'			=> array('meta-webindexer/', '', 'AI_CRAWLERS'),
+		'PerplexityBot [Bot]'			=> array('PerplexityBot/', '', 'AI_CRAWLERS'),
+		'Perplexity-User [Bot]'			=> array('Perplexity-User', '', 'AI_CRAWLERS'),
+		'Bytespider [Bot]'				=> array('Bytespider', '', 'AI_CRAWLERS'),
+		'TikTokSpider [Bot]'			=> array('TikTokSpider', '', 'AI_CRAWLERS'),
+		'Applebot [Bot]'				=> array('Applebot/', '', 'AI_CRAWLERS'),
+		'Applebot-Extended [Bot]'		=> array('Applebot-Extended', '', 'AI_CRAWLERS'),
+		'Cohere [Bot]'					=> array('cohere-ai', '', 'AI_CRAWLERS'),
+		'Cohere Training Crawler [Bot]'	=> array('cohere-training-data-crawler', '', 'AI_CRAWLERS'),
+		'Diffbot [Bot]'					=> array('Diffbot', '', 'AI_CRAWLERS'),
+		'CCBot [Bot]'					=> array('CCBot/', '', 'AI_CRAWLERS'),
 	);
 
 	/**
